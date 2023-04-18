@@ -1,7 +1,9 @@
-|Sl. No.| electronic Components or Parts used| Mechanical Components or Parts used|Mechanism/working Principle Identified| links|
-|.......| ...................................|....................................|......................................| .....|
-||||||
-||||||
-||||||
-||||||
-
+|Sl. No.| electronic Components or Parts used| Mechanical Components or Parts used |Mechanism/working Principle Identified| links|
+|-------| -----------------------------------|------------------------------------ |--------------------------------------| -----|
+|1|Microcontroller||The microcontroller works on the principle of digital electronics, where the input signals are represented as binary values (0 or 1) and processed using logic gates, such as AND, OR, and NOT gates.it recieves,processes and transmits signals|https://www.codrey.com/learn/microcontroller-basics|
+|2|sensors||sensors emit a signal and measure the time it takes for the signal to bounce back or be absorbed, which can provide information about the distance or location of the object or movement |https://www.sciencedirect.com/topics/chemistry/sensing-principle#:~:text=The%20sensing%20principle%20of%20an,quantitative%20and%2For%20qualitative%20measurements|
+|3|Actuators|| actuators receive input signals from electronic devices or power sources, and generate output motion or force that can be used to control other devices or perform a specific function.|https://www.engineersgarage.com/what-is-actuator/|
+|4| Arduino Nano| |                           Inputs:Sensors and switches are connected to the controller These inputs are mainly signals.
+Programming:The board is programmed to take its inputs and make decisions based on the information it receives Outputs:the output is the signal the Arduino sends to a component  | |
+|5||Robotic Arms|speed and movement is controlled by varying the flow of current in the stepper motor|https://science.howstuffworks.com/robot2.htm|
+|6||cranes| Newton's second law  For a body whose mass m is constant it can be written in the form F = ma. force required to move load depends on mass of the load. mass should not exceed the lifting capacity of the crane|https://brynthomascranes.com/types-of-cranes/#how-do-cranes-work|
